@@ -102,6 +102,41 @@ const galleryItems = [
     location: "Italy",
     category: "Life in Italy",
   },
+  // New landscape video
+  {
+    type: "video",
+    src: "https://res.cloudinary.com/dgayidmn/video/upload/v1796050954/Bincy_Paul_Interview.mp4",
+    alt: "Nurses sharing their experience in Italy",
+    location: "Italy",
+    category: "Our Nurses",
+  },
+
+  // New landscape image
+  {
+    type: "image",
+    src: "/images/Bincy Image.png",
+    alt: "Nursing community in Italy",
+    location: "Italy",
+    category: "In the Community",
+  },
+
+  // New portrait video
+  {
+    type: "video",
+    src: "https://res.cloudinary.com/dgayidmn/video/upload/v1796050823/Bincy_Arrival.mp4",
+    alt: "A nurse sharing her journey",
+    location: "Italy",
+    category: "Our Nurses",
+  },
+
+  // New portrait image
+  {
+    type: "image",
+    src: "/images/Bincy Image 2.png",
+    alt: "A special moment in Italy",
+    location: "Italy",
+    category: "Life in Italy",
+  },
 ];
 
 const categories = [
