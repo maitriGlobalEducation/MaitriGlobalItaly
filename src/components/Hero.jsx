@@ -17,11 +17,32 @@ const Hero = () => {
   ];
 
   return (
-    <div className="relative w-full h-screen overflow-hidden">
+    <section className="relative isolate w-full min-h-[100svh] overflow-hidden bg-gray-900">
+      {/* Video Background */}
+      <div className="absolute inset-0 z-[-1] overflow-hidden pointer-events-none">
+        <video
+          src="/vid.mp4"
+          autoPlay
+          loop
+          muted
+          playsInline
+          preload="auto"
+          poster="/hro.jpg"
+          className="absolute inset-0 h-full w-full object-cover"
+        />
+
+        {/* Dark Overlay */}
+        <div className="absolute inset-0 bg-black/45" />
+
+        {/* Additional Gradient for Better Text Visibility */}
+        <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-transparent to-black/35" />
+      </div>
+
       {/* Logo */}
       <a
         href="#"
-        className="absolute top-16 sm:top-14 md:top-0 left-1/2 -translate-x-1/2 z-30 flex items-center justify-center h-28 w-40 sm:h-36 sm:w-48 md:h-34 md:w-auto"
+        aria-label="Stella HR Home"
+        className="absolute top-15 sm:top-14 md:top-2 left-1/2 -translate-x-1/2 z-30 flex items-center justify-center h-27 w-36 sm:h-34 sm:w-44 md:h-34 md:w-48 lg:h-40 lg:w-56"
       >
         <img
           src="images/StallaHRLogo-noBG.png"
@@ -132,7 +153,7 @@ const Hero = () => {
             menuOpen ? "translate-x-0" : "translate-x-full"
           }`}
         >
-          <nav className="flex flex-col gap-6 text-base sm:text-lg font-semibold text-gray-800">
+          <nav className="flex flex-col gap-5 sm:gap-6 text-base sm:text-lg font-semibold text-gray-800">
             {menuItems.map((item) => (
               <a
                 key={item.href}
@@ -147,80 +168,38 @@ const Hero = () => {
         </div>
       </div>
 
-      {/* Video Background */}
-      <div
-        style={{
-          position: "absolute",
-          top: 0,
-          left: 0,
-          width: "100%",
-          height: "100%",
-          zIndex: 0,
-          overflow: "hidden",
-          pointerEvents: "none",
-        }}
-      >
-        <video
-          src="/vid.mp4"
-          autoPlay
-          loop
-          muted
-          playsInline
-          preload="auto"
-          poster="/hro.jpg"
-          style={{
-            position: "absolute",
-            top: 0,
-            left: 0,
-            width: "100%",
-            height: "100%",
-            objectFit: "cover",
-            border: "none",
-            filter: "brightness(0.7)",
-          }}
-        />
-      </div>
-
-      {/* Centered Content */}
-      <div className="absolute inset-0 flex flex-col items-center justify-center z-20 text-center px-4">
-        <h1 className="text-white text-4xl md:text-5xl lg:text-6xl font-bold mb-6 drop-shadow-2xl">
-          {t("hero.title")} <br />
-          {t("hero.brand")}
+      {/* Hero Content */}
+      <div className="relative z-10 flex min-h-[100svh] w-full flex-col items-center justify-center px-5 sm:px-8 pt-32 pb-12 sm:pt-36 md:pt-28 md:pb-16 text-center">
+        {/* Heading */}
+        <h1 className="max-w-5xl text-white text-[clamp(2.15rem,7vw,4.5rem)] leading-[1.12] font-bold tracking-tight mb-5 sm:mb-6 drop-shadow-2xl">
+          {t("hero.title")}
+          <br />
+          <span>{t("hero.brand")}</span>
         </h1>
 
-        <p className="text-white text-xl md:text-2xl lg:text-3xl font-medium mb-8 drop-shadow-2xl">
+        {/* Description */}
+        <p className="max-w-3xl text-white text-base sm:text-xl md:text-2xl lg:text-3xl leading-relaxed font-medium mb-7 sm:mb-9 drop-shadow-xl">
           {t("hero.description")}
         </p>
 
-        <div className="flex flex-col sm:flex-row gap-4 w-full max-w-md justify-center items-center">
+        {/* CTA Buttons */}
+        <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 w-full max-w-xl justify-center items-stretch sm:items-center">
           <a
             href="#eligibility"
-            className="bg-blue-200 text-black font-semibold px-6 py-3 rounded-full shadow hover:bg-blue-300 transition w-full sm:w-auto text-center"
+            className="group inline-flex items-center justify-center min-h-12 sm:min-h-14 bg-blue-200 text-gray-950 font-semibold text-sm sm:text-base px-7 py-3.5 sm:py-4 rounded-full shadow-lg hover:bg-blue-300 hover:-translate-y-0.5 hover:shadow-xl transition-all duration-300 w-full sm:w-auto text-center"
           >
             {t("hero.eligibilityButton")}
           </a>
 
           <a
             href="#eligibility-form"
-            className="bg-yellow-400 text-black font-semibold px-6 py-3 rounded-full shadow hover:bg-yellow-500 transition w-full sm:w-auto text-center"
+            className="group inline-flex items-center justify-center min-h-12 sm:min-h-14 bg-yellow-400 text-gray-950 font-semibold text-sm sm:text-base px-7 py-3.5 sm:py-4 rounded-full shadow-lg hover:bg-yellow-500 hover:-translate-y-0.5 hover:shadow-xl transition-all duration-300 w-full sm:w-auto text-center"
           >
             {t("hero.applicationButton")}
           </a>
         </div>
       </div>
-
-      {/* Slide-in Animation */}
-      <style>{`
-        @keyframes slide-in {
-          from { transform: translateX(100%); }
-          to { transform: translateX(0); }
-        }
-
-        .animate-slide-in {
-          animation: slide-in 0.3s cubic-bezier(0.4,0,0.2,1);
-        }
-      `}</style>
-    </div>
+    </section>
   );
 };
 

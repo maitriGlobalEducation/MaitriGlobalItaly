@@ -6,88 +6,99 @@ const AboutUs = () => {
 
   return (
     <>
-      <div className="w-full h-6 bg-green-600"></div>
+      {/* Top Accent */}
+      <div className="w-full h-2 sm:h-3 bg-green-600" />
 
-      <section
-        id="about"
-        className="w-full min-h-0 bg-white flex flex-col items-center mt-[15px] mb-[15px] mx-4 lg:mx-0"
-      >
-        <div className="container mx-auto flex flex-col lg:flex-row items-stretch px-0 lg:px-10 pr-10 m-0">
-          {/* Left: Image */}
-          <div
-            className="lg:w-1/2 w-full flex items-center justify-center lg:mb-0 m-0 p-0"
-            data-aos="fade-right"
-          >
-            <img
-              src="/aboutus.jpg"
-              alt={t("about.imageAlt")}
-              className="max-w-full max-h-[480px] w-full md:w-[420px] h-auto object-contain rounded-xl shadow-md mx-auto"
-            />
-          </div>
+      <section id="about" className="w-full bg-white py-10 sm:py-16 lg:py-20">
+        <div className="container mx-auto px-5 sm:px-8 lg:px-10">
+          <div className="flex flex-col lg:flex-row items-center gap-7 sm:gap-12 lg:gap-14">
+            {/* Left: Image */}
+            <div
+              className="w-full lg:w-1/2 flex items-center justify-center"
+              data-aos="fade-right"
+            >
+              <div className="w-full max-w-xl overflow-hidden rounded-2xl shadow-lg">
+                <img
+                  src="/aboutus.jpg"
+                  alt={t("about.imageAlt")}
+                  className="w-full h-60 sm:h-80 md:h-96 lg:h-[440px] object-cover object-center transition-transform duration-700 hover:scale-[1.02]"
+                />
+              </div>
+            </div>
 
-          {/* Right: Heading and Text Content */}
-          <div
-            className="lg:w-1/2 w-full flex flex-col justify-center m-0 p-0 lg:pl-8 lg:pr-12 px-2 mx-2"
-            data-aos="fade-left"
-          >
-            <h2 className="text-5xl md:text-7xl font-bold text-black text-left w-full mb-6">
-              {t("about.title")}
-            </h2>
+            {/* Right: Heading and Text Content */}
+            <div
+              className="w-full lg:w-1/2 flex flex-col justify-center"
+              data-aos="fade-left"
+            >
+              {/* Heading */}
+              <h2 className="text-3xl sm:text-5xl md:text-6xl lg:text-6xl font-bold text-gray-900 leading-tight tracking-tight mb-4 sm:mb-7">
+                {t("about.title")}
+              </h2>
 
-            <p className="text-lg md:text-xl text-black font-normal m-0 p-0">
-              {t("about.introduction.beforeNurses")}{" "}
-              <span className="font-bold">
-                {t("about.introduction.nurses")}
-              </span>{" "}
-              {t("about.introduction.and")}{" "}
-              <span className="font-bold">
-                {t("about.introduction.assistantNurses")}
-              </span>{" "}
-              {t("about.introduction.afterNurses")}{" "}
-              <span className="font-bold">
-                <a
-                  href="https://maitriglobaleducation.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-blue-600 underline hover:text-blue-800"
-                >
-                  {t("about.introduction.parentOrganization")}
-                </a>
-              </span>
-              {t("about.introduction.afterParentOrganization")}
-            </p>
-
-            <hr className="border-gray-400 m-0 p-0 my-4" />
-
-            <div className="m-0 p-0">
-              <p className="text-lg md:text-xl text-black font-bold m-0 p-0">
-                {t("about.subheading")}
-              </p>
-
-              <p className="text-lg md:text-xl text-black font-normal m-0 p-0">
-                {t("about.details.beforeParentOrganization")}{" "}
-                <span className="font-bold">
+              {/* Introduction */}
+              <p className="text-sm sm:text-lg lg:text-xl text-gray-700 leading-relaxed">
+                {t("about.introduction.beforeNurses")}{" "}
+                <span className="font-semibold text-gray-900">
+                  {t("about.introduction.nurses")}
+                </span>{" "}
+                {t("about.introduction.and")}{" "}
+                <span className="font-semibold text-gray-900">
+                  {t("about.introduction.assistantNurses")}
+                </span>{" "}
+                {t("about.introduction.afterNurses")}{" "}
+                <span className="font-semibold">
                   <a
                     href="https://maitriglobaleducation.com"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-blue-600 underline hover:text-blue-800"
+                    className="text-blue-600 underline underline-offset-4 decoration-blue-300 hover:text-blue-800 transition-colors"
                   >
-                    {t("about.details.parentOrganization")}
+                    {t("about.introduction.parentOrganization")}
                   </a>
                 </span>
-                {t("about.details.afterParentOrganization")}
-                <br />
-                {t("about.details.supportBefore")}{" "}
-                <span className="font-bold">{t("about.details.support")}</span>{" "}
-                {t("about.details.supportAfter")}
+                {t("about.introduction.afterParentOrganization")}
               </p>
+
+              {/* Divider */}
+              <div className="w-full h-px bg-gray-200 my-5 sm:my-7" />
+
+              {/* Additional Information */}
+              <div className="space-y-2 sm:space-y-3">
+                <h3 className="text-base sm:text-xl font-bold text-gray-900">
+                  {t("about.subheading")}
+                </h3>
+
+                <p className="text-sm sm:text-lg lg:text-xl text-gray-700 leading-relaxed">
+                  {t("about.details.beforeParentOrganization")}{" "}
+                  <span className="font-semibold">
+                    <a
+                      href="https://maitriglobaleducation.com"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-blue-600 underline underline-offset-4 decoration-blue-300 hover:text-blue-800 transition-colors"
+                    >
+                      {t("about.details.parentOrganization")}
+                    </a>
+                  </span>
+                  {t("about.details.afterParentOrganization")}
+                  <br />
+                  <span className="inline-block mt-2">
+                    {t("about.details.supportBefore")}{" "}
+                    <span className="font-semibold text-gray-900">
+                      {t("about.details.support")}
+                    </span>{" "}
+                    {t("about.details.supportAfter")}
+                  </span>
+                </p>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      <div className="w-full h-6 bg-red-600"></div>
+      {/* Bottom Accent */}
+      <div className="w-full h-2 sm:h-3 bg-red-600" />
     </>
   );
 };

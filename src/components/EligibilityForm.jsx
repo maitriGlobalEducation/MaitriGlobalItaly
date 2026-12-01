@@ -218,44 +218,44 @@ const EligibilityForm = () => {
         muted
         loop
         playsInline
-        className="absolute top-0 left-0 w-full h-full object-cover z-0 filter brightness-70 blur-[1px]"
+        className="absolute inset-0 z-0 h-full w-full object-cover brightness-70 blur-[1px]"
       >
         <source src="/formbg.mp4" type="video/mp4" />
         {t("eligibilityForm.messages.videoUnsupported")}
       </video>
 
       {/* Form Container */}
-      <div className="relative z-20 flex items-center justify-center px-4 py-10 min-h-screen">
-        <div className="bg-white w-full max-w-4xl p-8 md:p-10 rounded-lg shadow-2xl text-gray-900 bg-opacity-95 backdrop-blur-md relative">
+      <div className="relative z-20 flex min-h-screen items-center justify-center px-3 py-6 sm:px-6 sm:py-10">
+        <div className="relative w-full max-w-4xl rounded-lg bg-white p-4 pt-24 text-gray-900 shadow-2xl sm:p-6 sm:pt-8 md:p-10">
           {/* Logo */}
           <a
             href="#"
-            className="absolute top-0 left-0 z-10 flex items-center h-32 w-32 p-2"
+            className="absolute left-2 top-2 z-10 flex h-20 w-20 items-center justify-center p-1 sm:left-3 sm:top-3 sm:h-28 sm:w-28 sm:p-2"
           >
             <img
               src="/logomtg.png"
               alt={t("eligibilityForm.logoAlt")}
-              className="h-full object-contain"
+              className="h-full w-full object-contain"
             />
           </a>
 
           {/* Form Title */}
           {!submitted && (
-            <h2 className="text-3xl font-bold text-green-700 mb-6 pl-20">
+            <h2 className="mb-5 text-2xl font-bold leading-tight text-green-700 sm:mb-6 sm:pl-28 sm:text-3xl md:text-4xl">
               {t("eligibilityForm.title")}
             </h2>
           )}
 
           {!submitted && (
-            <div className="mb-6">
-              <div className="h-2 bg-gray-200 rounded-full overflow-hidden">
+            <div className="mb-5 sm:mb-6">
+              <div className="h-1.5 overflow-hidden rounded-full bg-gray-200 sm:h-2">
                 <div
                   className="h-full bg-green-600 transition-all duration-300"
                   style={{ width: `${progressPercent}%` }}
                 />
               </div>
 
-              <p className="text-center text-sm mt-2 text-gray-500">
+              <p className="mt-2 text-center text-xs text-gray-500 sm:text-sm">
                 {t("eligibilityForm.progress", {
                   current: step + 1,
                   total: steps.length,
@@ -267,20 +267,20 @@ const EligibilityForm = () => {
 
           {/* Submitted Successfully */}
           {submitted ? (
-            <div className="text-center py-20">
-              <h2 className="text-3xl font-bold text-green-700 mb-4">
+            <div className="py-14 text-center sm:py-20">
+              <h2 className="mb-3 text-2xl font-bold text-green-700 sm:mb-4 sm:text-3xl">
                 {t("eligibilityForm.messages.thankYou")}
               </h2>
 
-              <p className="text-lg text-gray-700">
+              <p className="text-sm text-gray-700 sm:text-lg">
                 {t("eligibilityForm.messages.success")}
               </p>
             </div>
           ) : (
-            <form className="space-y-6">
+            <form className="space-y-5 sm:space-y-6">
               {/* Step 1: Personal Information */}
               {step === 0 && (
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6">
                   <div>
                     <label className={labelStyle}>
                       {t("eligibilityForm.fields.fullName")}
@@ -288,7 +288,7 @@ const EligibilityForm = () => {
 
                     <input {...register("fullName")} className={inputStyle} />
 
-                    <p className="text-red-500 text-sm">
+                    <p className="mt-1 text-xs text-red-500 sm:text-sm">
                       {errors.fullName?.message}
                     </p>
                   </div>
@@ -318,7 +318,7 @@ const EligibilityForm = () => {
                       )}
                     />
 
-                    <p className="text-red-500 text-sm">
+                    <p className="mt-1 text-xs text-red-500 sm:text-sm">
                       {errors.dob?.message}
                     </p>
                   </div>
@@ -343,7 +343,7 @@ const EligibilityForm = () => {
                       </option>
                     </select>
 
-                    <p className="text-red-500 text-sm">
+                    <p className="mt-1 text-xs text-red-500 sm:text-sm">
                       {errors.gender?.message}
                     </p>
                   </div>
@@ -358,7 +358,7 @@ const EligibilityForm = () => {
                       className={inputStyle}
                     />
 
-                    <p className="text-red-500 text-sm">
+                    <p className="mt-1 text-xs text-red-500 sm:text-sm">
                       {errors.nationality?.message}
                     </p>
                   </div>
@@ -370,7 +370,7 @@ const EligibilityForm = () => {
 
                     <input {...register("country")} className={inputStyle} />
 
-                    <p className="text-red-500 text-sm">
+                    <p className="mt-1 text-xs text-red-500 sm:text-sm">
                       {errors.country?.message}
                     </p>
                   </div>
@@ -382,19 +382,19 @@ const EligibilityForm = () => {
 
                     <input {...register("phone")} className={inputStyle} />
 
-                    <p className="text-red-500 text-sm">
+                    <p className="mt-1 text-xs text-red-500 sm:text-sm">
                       {errors.phone?.message}
                     </p>
                   </div>
 
-                  <div className="md:col-span-2">
+                  <div className="sm:col-span-2">
                     <label className={labelStyle}>
                       {t("eligibilityForm.fields.email")}
                     </label>
 
                     <input {...register("email")} className={inputStyle} />
 
-                    <p className="text-red-500 text-sm">
+                    <p className="mt-1 text-xs text-red-500 sm:text-sm">
                       {errors.email?.message}
                     </p>
                   </div>
@@ -403,7 +403,7 @@ const EligibilityForm = () => {
 
               {/* Step 2: Professional Information */}
               {step === 1 && (
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6">
                   <div>
                     <label className={labelStyle}>
                       {t("eligibilityForm.fields.position")}
@@ -413,21 +413,18 @@ const EligibilityForm = () => {
                       <option value="">
                         {t("eligibilityForm.placeholders.selectPosition")}
                       </option>
-
                       <option value="Registered Nurse">
                         {t("eligibilityForm.options.registeredNurse")}
                       </option>
-
                       <option value="Assistant Nurse">
                         {t("eligibilityForm.options.assistantNurse")}
                       </option>
-
                       <option value="Other">
                         {t("eligibilityForm.options.other")}
                       </option>
                     </select>
 
-                    <p className="text-red-500 text-sm">
+                    <p className="mt-1 text-xs text-red-500 sm:text-sm">
                       {errors.position?.message}
                     </p>
                   </div>
@@ -444,21 +441,18 @@ const EligibilityForm = () => {
                       <option value="">
                         {t("eligibilityForm.placeholders.selectQualification")}
                       </option>
-
                       <option value="B.Sc. Nursing">B.Sc. Nursing</option>
                       <option value="GNM">GNM</option>
                       <option value="ANM">ANM</option>
-
                       <option value="Diploma">
                         {t("eligibilityForm.options.diploma")}
                       </option>
-
                       <option value="Other">
                         {t("eligibilityForm.options.other")}
                       </option>
                     </select>
 
-                    <p className="text-red-500 text-sm">
+                    <p className="mt-1 text-xs text-red-500 sm:text-sm">
                       {errors.qualification?.message}
                     </p>
                   </div>
@@ -485,7 +479,7 @@ const EligibilityForm = () => {
                       )}
                     />
 
-                    <p className="text-red-500 text-sm">
+                    <p className="mt-1 text-xs text-red-500 sm:text-sm">
                       {errors.graduationYear?.message}
                     </p>
                   </div>
@@ -499,21 +493,18 @@ const EligibilityForm = () => {
                       <option value="">
                         {t("eligibilityForm.placeholders.select")}
                       </option>
-
                       <option value="Yes">
                         {t("eligibilityForm.options.yes")}
                       </option>
-
                       <option value="No">
                         {t("eligibilityForm.options.no")}
                       </option>
-
                       <option value="In Process">
                         {t("eligibilityForm.options.inProcess")}
                       </option>
                     </select>
 
-                    <p className="text-red-500 text-sm">
+                    <p className="mt-1 text-xs text-red-500 sm:text-sm">
                       {errors.registered?.message}
                     </p>
                   </div>
@@ -530,21 +521,18 @@ const EligibilityForm = () => {
                       <option value="">
                         {t("eligibilityForm.placeholders.select")}
                       </option>
-
                       <option value="Yes">
                         {t("eligibilityForm.options.yes")}
                       </option>
-
                       <option value="No">
                         {t("eligibilityForm.options.no")}
                       </option>
-
                       <option value="Partially">
                         {t("eligibilityForm.options.partially")}
                       </option>
                     </select>
 
-                    <p className="text-red-500 text-sm">
+                    <p className="mt-1 text-xs text-red-500 sm:text-sm">
                       {errors.documentsReady?.message}
                     </p>
                   </div>
@@ -561,21 +549,18 @@ const EligibilityForm = () => {
                       <option value="">
                         {t("eligibilityForm.placeholders.select")}
                       </option>
-
                       <option value="Yes">
                         {t("eligibilityForm.options.yes")}
                       </option>
-
                       <option value="No">
                         {t("eligibilityForm.options.no")}
                       </option>
-
                       <option value="Applied">
                         {t("eligibilityForm.options.applied")}
                       </option>
                     </select>
 
-                    <p className="text-red-500 text-sm">
+                    <p className="mt-1 text-xs text-red-500 sm:text-sm">
                       {errors.passportStatus?.message}
                     </p>
                   </div>
@@ -584,7 +569,7 @@ const EligibilityForm = () => {
 
               {/* Step 3: Language & Availability */}
               {step === 2 && (
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6">
                   <div>
                     <label className={labelStyle}>
                       {t("eligibilityForm.fields.studiedItalian")}
@@ -597,21 +582,18 @@ const EligibilityForm = () => {
                       <option value="">
                         {t("eligibilityForm.placeholders.select")}
                       </option>
-
                       <option value="Yes">
                         {t("eligibilityForm.options.yes")}
                       </option>
-
                       <option value="No">
                         {t("eligibilityForm.options.no")}
                       </option>
-
                       <option value="Willing to start soon">
                         {t("eligibilityForm.options.willingToStart")}
                       </option>
                     </select>
 
-                    <p className="text-red-500 text-sm">
+                    <p className="mt-1 text-xs text-red-500 sm:text-sm">
                       {errors.studiedItalian?.message}
                     </p>
                   </div>
@@ -625,21 +607,18 @@ const EligibilityForm = () => {
                       <option value="">
                         {t("eligibilityForm.placeholders.select")}
                       </option>
-
                       <option value="Online">
                         {t("eligibilityForm.options.online")}
                       </option>
-
                       <option value="Offline (India)">
                         {t("eligibilityForm.options.offline")}
                       </option>
-
                       <option value="Not decided">
                         {t("eligibilityForm.options.notDecided")}
                       </option>
                     </select>
 
-                    <p className="text-red-500 text-sm">
+                    <p className="mt-1 text-xs text-red-500 sm:text-sm">
                       {errors.mode?.message}
                     </p>
                   </div>
@@ -666,7 +645,7 @@ const EligibilityForm = () => {
                       )}
                     />
 
-                    <p className="text-red-500 text-sm">
+                    <p className="mt-1 text-xs text-red-500 sm:text-sm">
                       {errors.availableDate?.message}
                     </p>
                   </div>
@@ -689,12 +668,12 @@ const EligibilityForm = () => {
               )}
 
               {/* Navigation Buttons */}
-              <div className="flex justify-between pt-6">
+              <div className="flex justify-between gap-3 pt-3 sm:pt-6">
                 <button
                   type="button"
                   onClick={handleBack}
                   disabled={step === 0}
-                  className="bg-gray-300 hover:bg-gray-400 px-4 py-2 rounded text-gray-800 disabled:opacity-50"
+                  className="rounded bg-gray-300 px-4 py-2 text-sm text-gray-800 transition-colors hover:bg-gray-400 disabled:cursor-not-allowed disabled:opacity-50 sm:px-6 sm:py-2.5 sm:text-base"
                 >
                   {t("eligibilityForm.buttons.back")}
                 </button>
@@ -703,7 +682,7 @@ const EligibilityForm = () => {
                   <button
                     type="button"
                     onClick={handleNext}
-                    className="bg-blue-500 hover:bg-blue-600 px-4 py-2 rounded text-white cursor-pointer"
+                    className="cursor-pointer rounded bg-blue-500 px-5 py-2 text-sm text-white transition-colors hover:bg-blue-600 sm:px-6 sm:py-2.5 sm:text-base"
                   >
                     {t("eligibilityForm.buttons.next")}
                   </button>
@@ -712,16 +691,16 @@ const EligibilityForm = () => {
                     type="button"
                     onClick={handleSubmit(onSubmit)}
                     disabled={isSubmitting}
-                    className={`${
+                    className={`flex items-center gap-2 rounded px-5 py-2 text-sm text-white transition-colors sm:px-6 sm:py-2.5 sm:text-base ${
                       isSubmitting
-                        ? "bg-green-300 cursor-not-allowed"
-                        : "bg-green-500 hover:bg-green-600 cursor-pointer"
-                    } px-4 py-2 rounded text-white flex items-center gap-2`}
+                        ? "cursor-not-allowed bg-green-300"
+                        : "cursor-pointer bg-green-500 hover:bg-green-600"
+                    }`}
                   >
                     {isSubmitting ? (
                       <>
                         <svg
-                          className="animate-spin h-4 w-4 text-white"
+                          className="h-4 w-4 animate-spin text-white"
                           xmlns="http://www.w3.org/2000/svg"
                           fill="none"
                           viewBox="0 0 24 24"
@@ -734,7 +713,6 @@ const EligibilityForm = () => {
                             stroke="currentColor"
                             strokeWidth="4"
                           />
-
                           <path
                             className="opacity-75"
                             fill="currentColor"

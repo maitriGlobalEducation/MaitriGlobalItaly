@@ -22,111 +22,112 @@ const Services = () => {
   const { t } = useTranslation();
 
   const buttonRef = useRef(null);
-  const [bgHeight, setBgHeight] = useState();
   const containerRef = useRef(null);
+  const [bgHeight, setBgHeight] = useState(null);
 
   const services = t("services.items", { returnObjects: true });
 
   useEffect(() => {
-    function updateBgHeight() {
+    const updateBgHeight = () => {
       if (buttonRef.current && containerRef.current) {
         const buttonRect = buttonRef.current.getBoundingClientRect();
         const containerRect = containerRef.current.getBoundingClientRect();
 
-        // Height from top of container to 20px below button
-        const height = buttonRect.bottom - containerRect.top + 20;
+        const height = buttonRect.bottom - containerRect.top + 32;
         setBgHeight(height);
       }
-    }
+    };
 
     updateBgHeight();
+
+    const resizeObserver = new ResizeObserver(updateBgHeight);
+
+    if (containerRef.current) {
+      resizeObserver.observe(containerRef.current);
+    }
+
     window.addEventListener("resize", updateBgHeight);
 
-    return () => window.removeEventListener("resize", updateBgHeight);
-  }, []);
+    return () => {
+      resizeObserver.disconnect();
+      window.removeEventListener("resize", updateBgHeight);
+    };
+  }, [services]);
 
   return (
     <section
       id="services"
-      className="w-full min-h-screen bg-white flex flex-col items-center py-16 relative overflow-hidden"
       ref={containerRef}
+      className="relative w-full min-h-screen bg-white flex flex-col items-center py-10 sm:py-16 lg:py-20 overflow-hidden"
     >
       {/* Background Image */}
       <div
-        className="absolute left-0 top-0 w-full z-0"
+        className="absolute top-0 left-0 w-full z-0 transition-[height] duration-300"
         style={{
           height: bgHeight ? `${bgHeight}px` : "100%",
-          overflow: "hidden",
-          transition: "height 0.3s",
         }}
       >
         <div
+          className="absolute inset-0 bg-cover bg-center"
           style={{
             backgroundImage: "url(/servicebg.jpg)",
-            backgroundSize: "cover",
-            backgroundPosition: "center",
-            opacity: 0.8,
-            filter: "brightness(0.3)",
-            width: "100%",
-            height: "100%",
+            filter: "brightness(0.35)",
           }}
         />
 
-        <div
-          className="absolute inset-0 bg-black/40 z-0"
-          style={{ pointerEvents: "none" }}
-        />
+        <div className="absolute inset-0 bg-black/35" />
       </div>
 
-      <div className="max-w-6xl w-full mx-auto px-4 relative z-10">
+      <div className="relative z-10 w-full max-w-6xl mx-auto px-5 sm:px-8 lg:px-10">
         {/* Heading */}
-        <h2 className="text-5xl md:text-6xl font-bold text-center mb-4 text-white drop-shadow-lg">
-          {t("services.title")}
-        </h2>
+        <div className="text-center mb-7 sm:mb-10 lg:mb-12">
+          <h2 className="text-3xl sm:text-5xl md:text-6xl font-bold text-white leading-tight tracking-tight mb-3 sm:mb-4 drop-shadow-lg">
+            {t("services.title")}
+          </h2>
 
-        <p className="text-center text-lg md:text-xl mb-10 max-w-2xl mx-auto text-white drop-shadow">
-          {t("services.description.line1")}
-          <br />
-          {t("services.description.line2")}
-        </p>
+          <p className="text-sm sm:text-lg md:text-xl text-white leading-relaxed max-w-2xl mx-auto drop-shadow-md">
+            {t("services.description.line1")}
+            <br className="hidden sm:block" /> {t("services.description.line2")}
+          </p>
+        </div>
 
         {/* Services Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-8">
-          {services.map((service, idx) => {
-            const Icon = icons[idx];
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-5 lg:gap-7">
+          {Array.isArray(services) &&
+            services.map((service, idx) => {
+              const Icon = icons[idx];
 
-            return (
-              <div
-                key={idx}
-                className="group flex flex-row items-center rounded-3xl shadow-md hover:shadow-lg hover:scale-105 transition-all duration-300 bg-white/90 overflow-hidden h-full border border-black-300 transform p-6"
-              >
-                <div className="flex items-center justify-center w-16 h-16 rounded-full bg-red-500 mr-6 flex-shrink-0 transition-all duration-300 group-hover:bg-transparent">
-                  <Icon
-                    size={32}
-                    className="text-white transition-all duration-300 group-hover:text-red-500"
-                  />
+              return (
+                <div
+                  key={idx}
+                  className="group flex items-center gap-3 sm:gap-5 rounded-xl sm:rounded-3xl border border-white/60 bg-white/95 p-3.5 sm:p-5 lg:p-6 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300 min-h-24 sm:min-h-32"
+                >
+                  {/* Icon */}
+                  <div className="flex shrink-0 items-center justify-center w-10 h-10 sm:w-14 sm:h-14 lg:w-16 lg:h-16 rounded-lg sm:rounded-2xl bg-red-500 shadow-sm group-hover:bg-red-600 group-hover:scale-105 transition-all duration-300">
+                    {Icon && <Icon className="text-white" size={20} />}
+                  </div>
+
+                  {/* Text */}
+                  <div className="flex min-w-0 flex-col justify-center">
+                    <h3 className="text-sm sm:text-lg lg:text-xl font-bold text-gray-900 leading-snug mb-1 sm:mb-1.5">
+                      {service.title}
+                    </h3>
+
+                    <p className="text-xs sm:text-sm lg:text-base text-gray-600 leading-relaxed whitespace-pre-line">
+                      {service.desc}
+                    </p>
+                  </div>
                 </div>
-
-                <div className="flex flex-col">
-                  <h3 className="font-bold text-lg md:text-xl text-black mb-1">
-                    {service.title}
-                  </h3>
-
-                  <p className="text-black text-sm md:text-base leading-snug whitespace-pre-line">
-                    {service.desc}
-                  </p>
-                </div>
-              </div>
-            );
-          })}
+              );
+            })}
         </div>
 
         {/* Eligibility Button */}
-        <div className="flex justify-center mt-10">
+        <div className="flex justify-center mt-7 sm:mt-10 lg:mt-12">
           <a
             href="#eligibility"
-            className="px-8 py-3 bg-red-500 text-white rounded-full shadow-lg text-lg font-semibold hover:bg-red-600 transition-all duration-200"
             ref={buttonRef}
+            className="inline-flex items-center justify-center min-h-11 sm:min-h-14 w-full sm:w-auto px-8 sm:px-10 py-3.5 sm:py-4 bg-red-500 text-white rounded-full shadow-lg text-sm sm:text-base font-semibold hover:bg-red-600 hover:-translate-y-0.5 hover:shadow-xl active:scale-[0.98] transition-all duration-300 text-center"
           >
             {t("services.eligibilityButton")}
           </a>
