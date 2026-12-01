@@ -1,3 +1,4 @@
+import { useTranslation } from "react-i18next";
 import {
   FaMapMarkerAlt,
   FaPhoneAlt,
@@ -10,6 +11,8 @@ import {
 import { SiTiktok } from "react-icons/si";
 
 const Footer = () => {
+  const { t } = useTranslation();
+
   const socialLinks = [
     {
       name: "YouTube",
@@ -44,15 +47,18 @@ const Footer = () => {
   ];
 
   const quickLinks = [
-    { label: "Home", href: "#" },
-    { label: "About Us", href: "#about" },
-    { label: "Services", href: "#services" },
-    { label: "Application Form", href: "#eligibility-form" },
+    { label: t("footer.links.home"), href: "#" },
+    { label: t("footer.links.about"), href: "#about" },
+    { label: t("footer.links.services"), href: "#services" },
+    {
+      label: t("footer.links.application"),
+      href: "#eligibility-form",
+    },
   ];
 
   const offices = [
     {
-      name: "Dubai Office",
+      name: t("footer.offices.dubai"),
       address: (
         <>
           Stella HR
@@ -64,7 +70,7 @@ const Footer = () => {
       ),
     },
     {
-      name: "Italy Office",
+      name: t("footer.offices.italy"),
       address: (
         <>
           Via di Villamagna 98
@@ -86,20 +92,19 @@ const Footer = () => {
               <div className="flex flex-col items-center sm:items-start">
                 <img
                   src="images/StallaHRLogo.jpeg"
-                  alt="Stella HR"
+                  alt={t("footer.logoAlt")}
                   className="w-40 h-32 sm:w-44 sm:h-36 object-contain"
                 />
 
                 <p className="text-sm text-gray-500 text-center sm:text-left leading-relaxed max-w-xs mt-2">
-                  Connecting opportunities and building a brighter future
-                  through global education and professional services.
+                  {t("footer.description")}
                 </p>
               </div>
 
               {/* Offices */}
               <div>
                 <h3 className="text-lg font-bold text-gray-900 mb-5 text-center sm:text-left">
-                  Head Offices
+                  {t("footer.headOffices")}
                 </h3>
 
                 <div className="space-y-5">
@@ -111,6 +116,7 @@ const Footer = () => {
 
                       <div className="flex items-start gap-2.5">
                         <FaMapMarkerAlt className="text-gray-400 mt-1 shrink-0 text-sm" />
+
                         <p className="text-sm text-gray-600 leading-relaxed">
                           {office.address}
                         </p>
@@ -123,7 +129,7 @@ const Footer = () => {
               {/* Contact */}
               <div>
                 <h3 className="text-lg font-bold text-gray-900 mb-5 text-center sm:text-left">
-                  Get in Touch
+                  {t("footer.contactHeading")}
                 </h3>
 
                 <div className="space-y-4">
@@ -132,6 +138,7 @@ const Footer = () => {
                     className="flex items-start gap-3 text-sm text-gray-600 hover:text-gray-950 transition-colors"
                   >
                     <FaEnvelope className="text-gray-400 mt-1 shrink-0" />
+
                     <span className="break-all">
                       hr@maitriglobaleducation.com
                     </span>
@@ -142,14 +149,16 @@ const Footer = () => {
                     className="flex items-start gap-3 text-sm text-gray-600 hover:text-gray-950 transition-colors"
                   >
                     <FaPhoneAlt className="text-gray-400 mt-1 shrink-0" />
-                    <span>UAE: +971 58 588 6690</span>
+
+                    <span>{t("footer.contacts.uae")}: +971 58 588 6690</span>
                   </a>
 
                   <div className="flex items-start gap-3">
                     <FaPhoneAlt className="text-gray-400 mt-1 shrink-0" />
+
                     <div className="flex flex-col gap-2 text-sm text-gray-600">
                       <span className="font-semibold text-gray-800">
-                        Italy Contacts
+                        {t("footer.contacts.italy")}
                       </span>
 
                       <a
@@ -173,12 +182,12 @@ const Footer = () => {
               {/* Quick Links & Socials */}
               <div className="flex flex-col items-center sm:items-start lg:items-start">
                 <h3 className="text-lg font-bold text-gray-900 mb-5">
-                  Quick Links
+                  {t("footer.quickLinks")}
                 </h3>
 
                 <ul className="space-y-3 text-sm text-gray-600">
                   {quickLinks.map((link) => (
-                    <li key={link.label}>
+                    <li key={link.href}>
                       <a
                         href={link.href}
                         className="hover:text-gray-950 hover:translate-x-1 inline-block transition-all duration-200"
@@ -191,7 +200,7 @@ const Footer = () => {
 
                 <div className="mt-7">
                   <h4 className="text-sm font-semibold text-gray-900 mb-3">
-                    Follow Us
+                    {t("footer.followUs")}
                   </h4>
 
                   <div className="flex items-center gap-2.5">
@@ -220,7 +229,7 @@ const Footer = () => {
           {/* Bottom Bar */}
           <div className="border-t border-gray-100 bg-gray-50/70 px-5 sm:px-8 py-4 flex flex-col sm:flex-row items-center justify-center sm:justify-between gap-2">
             <p className="text-xs sm:text-sm text-gray-500 text-center">
-              © {new Date().getFullYear()} Stella HR All Rights Reserved.
+              © {new Date().getFullYear()} Stella HR {t("footer.copyright")}
             </p>
           </div>
         </div>

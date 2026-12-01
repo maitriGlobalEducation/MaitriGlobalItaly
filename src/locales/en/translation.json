@@ -1,0 +1,266 @@
+{
+  "hero": {
+    "title": "Welcome to",
+    "brand": "Stella HR",
+    "description": "Empowering Healthcare Careers Across Borders",
+    "eligibilityButton": "Eligibility Criteria",
+    "applicationButton": "Start Application"
+  },
+  "navigation": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "whyChooseUs": "Why Choose Us",
+    "eligibility": "Eligibility",
+    "applicationForm": "Application Form",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "about": {
+    "title": "About Us",
+    "imageAlt": "About Stella HR",
+    "introduction": {
+      "beforeNurses": "Stella HR is a Dubai-based HR consultancy authorized to recruit qualified",
+      "nurses": "nurses",
+      "and": "and",
+      "assistantNurses": "assistant nurses",
+      "afterNurses": "to Italy. We specialize in international placements with a strong focus on ethical recruitment, transparency, and complete candidate support. Partnering with our parent organization,",
+      "parentOrganization": "Maitri Global Education",
+      "afterParentOrganization": "—a trusted name since 2009 in international education and recruitment based in Florence, Italy—we deliver seamless end-to-end services for aspiring healthcare professionals."
+    },
+    "subheading": "Bridging Talent with Opportunity",
+    "details": {
+      "beforeParentOrganization": "Operating from Dubai, Stella HR recruits skilled nurses and assistant nurses from India and the GCC to Italy. We are a subsidiary of",
+      "parentOrganization": "Maitri Global Education",
+      "afterParentOrganization": ", based in Florence, Italy, which has been working since 2009.",
+      "supportBefore": "Our strong collaboration with the Italian team ensures that candidates not only secure job opportunities in Italy but also receive full",
+      "support": "legal, linguistic, and settlement support",
+      "supportAfter": "in the country through our Italian partners."
+    }
+  },
+  "services": {
+    "title": "Our Services",
+    "description": {
+      "line1": "Recruitment of Nurses and Assistant Nurses to Italy",
+      "line2": "We specialize in placing qualified healthcare professionals into Italy's growing healthcare sector."
+    },
+    "eligibilityButton": "Check Eligibility",
+    "items": [
+      {
+        "title": "Candidate Screening & Documentation",
+        "desc": "Verification of education, transcripts, Nursing Council registration, and passport"
+      },
+      {
+        "title": "Document Legalization",
+        "desc": "Guidance and support for notarization, apostille, embassy submissions, and more"
+      },
+      {
+        "title": "Visa Assistance",
+        "desc": "Full visa process support, including VFS appointments and consular coordination"
+      },
+      {
+        "title": "Job Matching & Employer Procurement",
+        "desc": "Placement in hospitals, elder care homes (RSAs), and private clinics in Italy"
+      },
+      {
+        "title": "Language Formation",
+        "desc": "Online training by certified Italian experts based in Italy\nOffline classroom courses in India delivered through our authorized training partners"
+      },
+      {
+        "title": "Support in Italy",
+        "desc": "Through Maitri Global Education, we offer onboarding assistance, initial accommodation help, and legal support if needed"
+      }
+    ]
+  },
+  "whyChooseUs": {
+    "title": "Why Choose Us",
+    "button": "Let's Connect",
+    "benefits": [
+      "Licensed HR consultancy based in Dubai",
+      "Backed by 15+ years of experience in Italy and India through Maitri Global Education",
+      "Direct network of employers and healthcare providers in Italy",
+      "Full-cycle support from application to arrival",
+      "Italian language training led by native-level instructors",
+      "Transparent and ethical processes, guided by experienced professionals"
+    ],
+    "stats": {
+      "satisfaction": "Job Satisfaction Ratio",
+      "experience": "Years of Experience",
+      "location": "Based in Dubai with strong presence and partners in Italy",
+      "support": "Support from application to arrival",
+      "language": "Language assistance led by native-level instructors"
+    }
+  },
+
+  "nursesGallery": {
+    "eyebrow": "Life in Italy with Maitri",
+    "title": {
+      "before": "Real People.",
+      "highlight": "Real Journeys to Italy."
+    },
+    "description": "From airport arrivals to new friends, workplaces and everyday experiences — here are real moments from our nursing community as they begin their journey in Italy.",
+    "categories": {
+      "arrivalStories": "Arrival Stories",
+      "arrivalDescription": "First steps in a new country",
+      "nursingCommunity": "Our Nursing Community",
+      "communityDescription": "People, friendships and support",
+      "lifeInItaly": "Life in Italy",
+      "lifeDescription": "Work, culture and everyday life",
+      "ownWords": "In Their Own Words",
+      "ownWordsDescription": "Candid moments and experiences"
+    },
+    "featuredImageAlt": "Nursing team in Italy",
+    "gallery": {
+      "arrivalNurses": "Nurses arriving in Italy",
+      "airportWelcome": "Welcoming nurses at the airport",
+      "firstMoments": "First moments in Italy",
+      "nurseJourney": "A nurse shares her journey",
+      "meetingColleagues": "Nurses meeting their colleagues",
+      "arrivalExperience": "Arrival experience in Italy",
+      "everydayLife": "Everyday life in Italy",
+      "personalExperience": "A personal experience from Italy",
+      "lifeOutsideWork": "Life outside work",
+      "teamWelcoming": "Our team welcoming nurses",
+      "growingCommunity": "Our growing nursing community",
+      "dayInItaly": "A day in Italy",
+      "friendsAndColleagues": "Friends and colleagues",
+      "newBeginning": "A new beginning in Italy",
+      "sharedExperiences": "Nurses sharing their experience in Italy",
+      "nursingCommunity": "Nursing community in Italy",
+      "specialMoment": "A special moment in Italy",
+      "grosseto": "Grosseto, Tuscany, Italy",
+      "bibiena": "Bibiena, Tuscany, Italy",
+      "italy": "Italy",
+      "community": "Our Nursing Community in Italy"
+    },
+    "cta": {
+      "imageAlt": "Beautiful Italian city",
+      "eyebrow": "Your journey starts here",
+      "title": "Be Part of Our Growing Community",
+      "description": "Join hundreds of nurses who are building successful careers and fulfilling lives in Italy with the support of Maitri Global Consultancy."
+    }
+  },
+
+  "eligibility": {
+    "title": "Eligibility Criteria",
+    "description": "To apply, candidates must meet the following requirements:",
+    "points": [
+      "Valid degree or diploma in nursing or patient care assistance",
+      "Transcripts and registration certificate from the Nursing Council",
+      "A valid passport",
+      "Willingness to attend Italian language training",
+      "Commitment to relocate and work legally in Italy"
+    ]
+  },
+
+  "eligibilityForm": {
+    "title": "Healthcare Professional Application Form",
+    "logoAlt": "Maitri Global Education logo",
+    "progress": "Step {{current}} of {{total}}",
+    "steps": {
+      "personalInformation": "Personal Information",
+      "professionalInfo": "Professional Info",
+      "languageAvailability": "Language & Availability",
+      "additionalInfo": "Additional Info"
+    },
+    "fields": {
+      "fullName": "Full Name",
+      "dob": "Date of Birth",
+      "gender": "Gender",
+      "nationality": "Nationality",
+      "country": "Current Country",
+      "phone": "Mobile Number",
+      "email": "Email",
+      "position": "Position",
+      "qualification": "Qualification",
+      "graduationYear": "Graduation Year",
+      "registered": "Registered with Council?",
+      "documentsReady": "Documents Ready?",
+      "passportStatus": "Passport Status",
+      "studiedItalian": "Have you studied Italian?",
+      "mode": "Learning Mode",
+      "availableDate": "Available From",
+      "notes": "Additional Notes"
+    },
+    "placeholders": {
+      "date": "DD-MM-YYYY",
+      "select": "Select",
+      "selectGender": "Select Gender",
+      "selectPosition": "Select Position",
+      "selectQualification": "Select Qualification",
+      "selectYear": "Select Year",
+      "notes": "Any questions or comments?"
+    },
+    "options": {
+      "male": "Male",
+      "female": "Female",
+      "other": "Other",
+      "registeredNurse": "Registered Nurse",
+      "assistantNurse": "Assistant Nurse",
+      "diploma": "Diploma",
+      "yes": "Yes",
+      "no": "No",
+      "inProcess": "In Process",
+      "partially": "Partially",
+      "applied": "Applied",
+      "willingToStart": "Willing to start soon",
+      "online": "Online",
+      "offline": "Offline (India)",
+      "notDecided": "Not decided"
+    },
+    "validation": {
+      "fullNameRequired": "Full name is required",
+      "dobRequired": "Date of Birth is required",
+      "dobFuture": "Date of Birth cannot be in the future",
+      "genderRequired": "Gender is required",
+      "nationalityRequired": "Nationality is required",
+      "countryRequired": "Country is required",
+      "phoneRequired": "Phone number is required",
+      "emailRequired": "Email is required",
+      "invalidEmail": "Invalid email",
+      "positionRequired": "Position is required",
+      "qualificationRequired": "Qualification is required",
+      "graduationYearRequired": "Graduation year is required",
+      "selectOption": "Please select an option",
+      "availableDateRequired": "Available date is required",
+      "availableDatePast": "Available date cannot be in the past"
+    },
+    "buttons": {
+      "back": "Back",
+      "next": "Next",
+      "submit": "Submit",
+      "submitting": "Submitting..."
+    },
+    "messages": {
+      "thankYou": "Thank You!",
+      "success": "Your information has been saved. Someone from our team will contact you soon.",
+      "submissionFailed": "Submission failed. Please try again.",
+      "networkError": "Network error. Please check your connection.",
+      "videoUnsupported": "Your browser does not support the video tag."
+    }
+  },
+
+  "footer": {
+    "logoAlt": "Stella HR",
+    "description": "Connecting opportunities and building a brighter future through global education and professional services.",
+    "headOffices": "Head Offices",
+    "contactHeading": "Get in Touch",
+    "quickLinks": "Quick Links",
+    "followUs": "Follow Us",
+    "offices": {
+      "dubai": "Dubai Office",
+      "italy": "Italy Office"
+    },
+    "contacts": {
+      "uae": "UAE",
+      "italy": "Italy Contacts"
+    },
+    "links": {
+      "home": "Home",
+      "about": "About Us",
+      "services": "Services",
+      "application": "Application Form"
+    },
+    "copyright": "All Rights Reserved."
+  }
+}

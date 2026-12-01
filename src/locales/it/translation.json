@@ -1,0 +1,266 @@
+{
+  "hero": {
+    "title": "Benvenuti su",
+    "brand": "Stella HR",
+    "description": "Promuoviamo carriere nel settore sanitario oltre i confini nazionali",
+    "eligibilityButton": "Requisiti di idoneità",
+    "applicationButton": "Inizia la candidatura"
+  },
+  "navigation": {
+    "home": "Home",
+    "about": "Chi siamo",
+    "services": "Servizi",
+    "whyChooseUs": "Perché sceglierci",
+    "eligibility": "Requisiti",
+    "applicationForm": "Modulo di candidatura",
+    "openMenu": "Apri il menu",
+    "closeMenu": "Chiudi il menu"
+  },
+  "about": {
+    "title": "Chi siamo",
+    "imageAlt": "Informazioni su Stella HR",
+    "introduction": {
+      "beforeNurses": "Stella HR è una società di consulenza HR con sede a Dubai, autorizzata a reclutare",
+      "nurses": "infermieri",
+      "and": "e",
+      "assistantNurses": "operatori socio-sanitari",
+      "afterNurses": "qualificati da inserire in Italia. Siamo specializzati nel reclutamento internazionale, con una forte attenzione all'etica, alla trasparenza e al supporto completo dei candidati. In collaborazione con la nostra organizzazione madre,",
+      "parentOrganization": "Maitri Global Education",
+      "afterParentOrganization": "—un nome affidabile dal 2009 nel settore dell'istruzione internazionale e del reclutamento, con sede a Firenze, Italia—offriamo servizi completi e integrati ai professionisti sanitari che desiderano intraprendere un percorso lavorativo all'estero."
+    },
+    "subheading": "Mettiamo in contatto talenti e opportunità",
+    "details": {
+      "beforeParentOrganization": "Con sede operativa a Dubai, Stella HR recluta infermieri e operatori socio-sanitari qualificati provenienti dall'India e dai Paesi del GCC per opportunità lavorative in Italia. Siamo una società controllata da",
+      "parentOrganization": "Maitri Global Education",
+      "afterParentOrganization": ", con sede a Firenze, Italia, attiva dal 2009.",
+      "supportBefore": "La nostra stretta collaborazione con il team italiano garantisce ai candidati non solo opportunità di lavoro in Italia, ma anche un supporto completo",
+      "support": "legale, linguistico e per l'integrazione",
+      "supportAfter": "nel Paese, grazie ai nostri partner italiani."
+    }
+  },
+  "services": {
+    "title": "I nostri servizi",
+    "description": {
+      "line1": "Reclutamento di infermieri e operatori socio-sanitari per l'Italia",
+      "line2": "Siamo specializzati nell'inserimento di professionisti sanitari qualificati nel crescente settore sanitario italiano."
+    },
+    "eligibilityButton": "Verifica i requisiti",
+    "items": [
+      {
+        "title": "Selezione dei candidati e documentazione",
+        "desc": "Verifica dei titoli di studio, dei certificati, dell'iscrizione all'Ordine delle Professioni Infermieristiche e del passaporto"
+      },
+      {
+        "title": "Legalizzazione dei documenti",
+        "desc": "Consulenza e assistenza per autenticazioni notarili, apostille, presentazione dei documenti presso le ambasciate e altro"
+      },
+      {
+        "title": "Assistenza per il visto",
+        "desc": "Supporto completo per la procedura di rilascio del visto, inclusi appuntamenti VFS e coordinamento consolare"
+      },
+      {
+        "title": "Ricerca di lavoro e selezione dei datori di lavoro",
+        "desc": "Inserimento presso ospedali, residenze sanitarie assistenziali (RSA) e cliniche private in Italia"
+      },
+      {
+        "title": "Formazione linguistica",
+        "desc": "Formazione online tenuta da esperti certificati di lingua italiana con sede in Italia\nCorsi in presenza in India, organizzati tramite i nostri partner di formazione autorizzati"
+      },
+      {
+        "title": "Assistenza in Italia",
+        "desc": "Attraverso Maitri Global Education offriamo assistenza per l'inserimento iniziale, supporto per la sistemazione abitativa e assistenza legale, se necessaria"
+      }
+    ]
+  },
+  "whyChooseUs": {
+    "title": "Perché sceglierci",
+    "button": "Contattaci",
+    "benefits": [
+      "Società di consulenza HR autorizzata con sede a Dubai",
+      "Oltre 15 anni di esperienza in Italia e India grazie a Maitri Global Education",
+      "Rete diretta di datori di lavoro e strutture sanitarie in Italia",
+      "Supporto completo dalla candidatura all'arrivo",
+      "Formazione linguistica italiana tenuta da insegnanti con competenze linguistiche di livello madrelingua",
+      "Processi trasparenti ed etici, guidati da professionisti esperti"
+    ],
+    "stats": {
+      "satisfaction": "Tasso di soddisfazione lavorativa",
+      "experience": "Anni di esperienza",
+      "location": "Con sede a Dubai e una solida presenza e rete di partner in Italia",
+      "support": "Supporto dalla candidatura all'arrivo",
+      "language": "Assistenza linguistica con insegnanti di livello madrelingua"
+    }
+  },
+
+  "nursesGallery": {
+    "eyebrow": "La vita in Italia con Maitri",
+    "title": {
+      "before": "Persone vere.",
+      "highlight": "Storie vere di un percorso verso l'Italia."
+    },
+    "description": "Dagli arrivi in aeroporto alle nuove amicizie, ai luoghi di lavoro e alle esperienze quotidiane: ecco alcuni momenti autentici della nostra comunità infermieristica durante il loro percorso verso una nuova vita in Italia.",
+    "categories": {
+      "arrivalStories": "Storie di arrivo",
+      "arrivalDescription": "I primi passi in un nuovo Paese",
+      "nursingCommunity": "La nostra comunità infermieristica",
+      "communityDescription": "Persone, amicizie e sostegno",
+      "lifeInItaly": "La vita in Italia",
+      "lifeDescription": "Lavoro, cultura e vita quotidiana",
+      "ownWords": "Le loro testimonianze",
+      "ownWordsDescription": "Momenti autentici ed esperienze personali"
+    },
+    "featuredImageAlt": "Team infermieristico in Italia",
+    "gallery": {
+      "arrivalNurses": "Infermieri in arrivo in Italia",
+      "airportWelcome": "Accoglienza degli infermieri in aeroporto",
+      "firstMoments": "I primi momenti in Italia",
+      "nurseJourney": "Un'infermiera racconta il suo percorso",
+      "meetingColleagues": "Infermieri che incontrano i propri colleghi",
+      "arrivalExperience": "L'esperienza dell'arrivo in Italia",
+      "everydayLife": "La vita quotidiana in Italia",
+      "personalExperience": "Un'esperienza personale dall'Italia",
+      "lifeOutsideWork": "La vita al di fuori del lavoro",
+      "teamWelcoming": "Il nostro team dà il benvenuto agli infermieri",
+      "growingCommunity": "La nostra comunità infermieristica in crescita",
+      "dayInItaly": "Una giornata in Italia",
+      "friendsAndColleagues": "Amici e colleghi",
+      "newBeginning": "Un nuovo inizio in Italia",
+      "sharedExperiences": "Infermieri che raccontano la loro esperienza in Italia",
+      "nursingCommunity": "La comunità infermieristica in Italia",
+      "specialMoment": "Un momento speciale in Italia",
+      "grosseto": "Grosseto, Toscana, Italia",
+      "bibiena": "Bibiena, Toscana, Italia",
+      "italy": "Italia",
+      "community": "La nostra comunità infermieristica in Italia"
+    },
+    "cta": {
+      "imageAlt": "Una splendida città italiana",
+      "eyebrow": "Il tuo percorso inizia qui",
+      "title": "Entra a far parte della nostra comunità in crescita",
+      "description": "Unisciti a centinaia di infermieri che stanno costruendo carriere di successo e una vita appagante in Italia con il supporto di Maitri Global Consultancy."
+    }
+  },
+
+  "eligibility": {
+    "title": "Requisiti di idoneità",
+    "description": "Per candidarsi, i candidati devono soddisfare i seguenti requisiti:",
+    "points": [
+      "Laurea o diploma valido in infermieristica o assistenza alla persona",
+      "Certificati degli esami e certificato di iscrizione all'Ordine professionale degli infermieri",
+      "Passaporto in corso di validità",
+      "Disponibilità a frequentare un corso di lingua italiana",
+      "Impegno a trasferirsi e lavorare legalmente in Italia"
+    ]
+  },
+
+  "eligibilityForm": {
+    "title": "Modulo di candidatura per professionisti sanitari",
+    "logoAlt": "Logo Maitri Global Education",
+    "progress": "Passaggio {{current}} di {{total}}",
+    "steps": {
+      "personalInformation": "Informazioni personali",
+      "professionalInfo": "Informazioni professionali",
+      "languageAvailability": "Lingua e disponibilità",
+      "additionalInfo": "Informazioni aggiuntive"
+    },
+    "fields": {
+      "fullName": "Nome completo",
+      "dob": "Data di nascita",
+      "gender": "Genere",
+      "nationality": "Nazionalità",
+      "country": "Paese attuale",
+      "phone": "Numero di cellulare",
+      "email": "Email",
+      "position": "Posizione",
+      "qualification": "Qualifica",
+      "graduationYear": "Anno di conseguimento del titolo",
+      "registered": "Iscritto/a all'Ordine professionale?",
+      "documentsReady": "Documenti pronti?",
+      "passportStatus": "Stato del passaporto",
+      "studiedItalian": "Hai studiato italiano?",
+      "mode": "Modalità di apprendimento",
+      "availableDate": "Disponibile a partire dal",
+      "notes": "Note aggiuntive"
+    },
+    "placeholders": {
+      "date": "GG-MM-AAAA",
+      "select": "Seleziona",
+      "selectGender": "Seleziona il genere",
+      "selectPosition": "Seleziona la posizione",
+      "selectQualification": "Seleziona la qualifica",
+      "selectYear": "Seleziona l'anno",
+      "notes": "Hai domande o commenti?"
+    },
+    "options": {
+      "male": "Uomo",
+      "female": "Donna",
+      "other": "Altro",
+      "registeredNurse": "Infermiere professionale",
+      "assistantNurse": "Assistente infermieristico",
+      "diploma": "Diploma",
+      "yes": "Sì",
+      "no": "No",
+      "inProcess": "In corso",
+      "partially": "Parzialmente",
+      "applied": "Richiesto",
+      "willingToStart": "Disponibile a iniziare a breve",
+      "online": "Online",
+      "offline": "In presenza (India)",
+      "notDecided": "Non ancora deciso"
+    },
+    "validation": {
+      "fullNameRequired": "Il nome completo è obbligatorio",
+      "dobRequired": "La data di nascita è obbligatoria",
+      "dobFuture": "La data di nascita non può essere futura",
+      "genderRequired": "Il genere è obbligatorio",
+      "nationalityRequired": "La nazionalità è obbligatoria",
+      "countryRequired": "Il paese attuale è obbligatorio",
+      "phoneRequired": "Il numero di telefono è obbligatorio",
+      "emailRequired": "L'email è obbligatoria",
+      "invalidEmail": "Indirizzo email non valido",
+      "positionRequired": "La posizione è obbligatoria",
+      "qualificationRequired": "La qualifica è obbligatoria",
+      "graduationYearRequired": "L'anno di conseguimento del titolo è obbligatorio",
+      "selectOption": "Seleziona un'opzione",
+      "availableDateRequired": "La data di disponibilità è obbligatoria",
+      "availableDatePast": "La data di disponibilità non può essere nel passato"
+    },
+    "buttons": {
+      "back": "Indietro",
+      "next": "Avanti",
+      "submit": "Invia",
+      "submitting": "Invio in corso..."
+    },
+    "messages": {
+      "thankYou": "Grazie!",
+      "success": "Le tue informazioni sono state salvate. Un membro del nostro team ti contatterà presto.",
+      "submissionFailed": "Invio non riuscito. Riprova.",
+      "networkError": "Errore di rete. Controlla la tua connessione.",
+      "videoUnsupported": "Il tuo browser non supporta il tag video."
+    }
+  },
+
+  "footer": {
+    "logoAlt": "Stella HR",
+    "description": "Creiamo opportunità e costruiamo un futuro migliore attraverso l'istruzione internazionale e i servizi professionali.",
+    "headOffices": "Sedi principali",
+    "contactHeading": "Contattaci",
+    "quickLinks": "Link rapidi",
+    "followUs": "Seguici",
+    "offices": {
+      "dubai": "Ufficio di Dubai",
+      "italy": "Ufficio in Italia"
+    },
+    "contacts": {
+      "uae": "Emirati Arabi Uniti",
+      "italy": "Contatti in Italia"
+    },
+    "links": {
+      "home": "Home",
+      "about": "Chi siamo",
+      "services": "Servizi",
+      "application": "Modulo di candidatura"
+    },
+    "copyright": "Tutti i diritti riservati."
+  }
+}

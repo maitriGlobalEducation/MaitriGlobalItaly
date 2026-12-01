@@ -1,195 +1,179 @@
 "use client";
 
 import { Plane, Users, Building2, Heart } from "lucide-react";
+import { useTranslation } from "react-i18next";
 import VideoTitle from "./VideoTitle";
 
 const galleryItems = [
   {
     type: "image",
     src: "/images/1 3.png",
-    alt: "Nurses arriving in Italy",
-    location: "Grosseto, Toscana, Italy",
-    category: "Arrival at Italy",
+    alt: "nursesGallery.gallery.arrivalNurses",
+    location: "nursesGallery.gallery.grosseto",
+    category: "arrival",
   },
   {
     type: "image",
     src: "/images/2-3.jpeg",
-    alt: "Welcoming nurses at the airport",
-    location: "Grosseto, Toscana, Italy",
-    category: "At the Airport",
+    alt: "nursesGallery.gallery.airportWelcome",
+    location: "nursesGallery.gallery.grosseto",
+    category: "airport",
   },
   {
     type: "image",
     src: "/images/3-4.jpeg",
-    alt: "First moments in Italy",
-    location: "Bibiena, Toscana, Italy",
-    category: "Arrival at Italy",
+    alt: "nursesGallery.gallery.firstMoments",
+    location: "nursesGallery.gallery.bibiena",
+    category: "arrival",
   },
   {
     type: "video",
     src: "https://res.cloudinary.com/dgayidmn/video/upload/v1793179918/1_12.mp4",
-    alt: "A nurse shares her journey",
-    location: "Italy",
-    category: "Our Nurses",
+    alt: "nursesGallery.gallery.nurseJourney",
+    location: "nursesGallery.gallery.italy",
+    category: "nurses",
   },
   {
     type: "image",
     src: "/images/4 (1).png",
-    alt: "Nurses meeting their colleagues",
-    location: "Italy",
-    category: "Our Nurses",
+    alt: "nursesGallery.gallery.meetingColleagues",
+    location: "nursesGallery.gallery.italy",
+    category: "nurses",
   },
   {
     type: "video",
     src: "https://res.cloudinary.com/dgayidmn/video/upload/v1793180273/2_11_1.mp4",
-    alt: "Arrival experience in Italy",
-    location: "Italy",
-    category: "At the Airport",
+    alt: "nursesGallery.gallery.arrivalExperience",
+    location: "nursesGallery.gallery.italy",
+    category: "airport",
   },
   {
     type: "image",
     src: "/images/5.png",
-    alt: "Everyday life in Italy",
-    location: "Italy",
-    category: "Life in Italy",
+    alt: "nursesGallery.gallery.everydayLife",
+    location: "nursesGallery.gallery.italy",
+    category: "life",
   },
   {
     type: "video",
     src: "https://res.cloudinary.com/dgayidmn/video/upload/v1793180640/3_9_1_1.mp4",
-    alt: "A personal experience from Italy",
-    location: "Italy",
-    category: "Our Nurses",
+    alt: "nursesGallery.gallery.personalExperience",
+    location: "nursesGallery.gallery.italy",
+    category: "nurses",
   },
   {
     type: "image",
     src: "/images/6.png",
-    alt: "Life outside work",
-    location: "Italy",
-    category: "Life in Italy",
+    alt: "nursesGallery.gallery.lifeOutsideWork",
+    location: "nursesGallery.gallery.italy",
+    category: "life",
   },
   {
     type: "image",
     src: "/images/7.png",
-    alt: "Our team welcoming nurses",
-    location: "Grosseto, Toscana, Italy",
-    category: "Arrival at Italy",
+    alt: "nursesGallery.gallery.teamWelcoming",
+    location: "nursesGallery.gallery.grosseto",
+    category: "arrival",
   },
   {
     type: "image",
     src: "/images/8.png",
-    alt: "Our growing nursing community",
-    location: "Our Nursing Community in Italy",
-    category: "In the Community",
+    alt: "nursesGallery.gallery.growingCommunity",
+    location: "nursesGallery.gallery.community",
+    category: "community",
   },
   {
     type: "image",
     src: "/images/9.png",
-    alt: "A day in Italy",
-    location: "Italy",
-    category: "Life in Italy",
+    alt: "nursesGallery.gallery.dayInItaly",
+    location: "nursesGallery.gallery.italy",
+    category: "life",
   },
   {
     type: "image",
     src: "/images/10.png",
-    alt: "Friends and colleagues",
-    location: "Italy",
-    category: "In the Community",
+    alt: "nursesGallery.gallery.friendsAndColleagues",
+    location: "nursesGallery.gallery.italy",
+    category: "community",
   },
   {
     type: "image",
     src: "/images/11.jpeg",
-    alt: "A new beginning in Italy",
-    location: "Italy",
-    category: "Life in Italy",
+    alt: "nursesGallery.gallery.newBeginning",
+    location: "nursesGallery.gallery.italy",
+    category: "life",
   },
-  // New landscape video
   {
     type: "video",
     src: "https://res.cloudinary.com/dgayidmn/video/upload/v1796050954/Bincy_Paul_Interview.mp4",
-    alt: "Nurses sharing their experience in Italy",
-    location: "Italy",
-    category: "Our Nurses",
+    alt: "nursesGallery.gallery.sharedExperiences",
+    location: "nursesGallery.gallery.italy",
+    category: "nurses",
   },
-
-  // New landscape image
   {
     type: "image",
     src: "/images/Bincy Image.png",
-    alt: "Nursing community in Italy",
-    location: "Italy",
-    category: "In the Community",
+    alt: "nursesGallery.gallery.nursingCommunity",
+    location: "nursesGallery.gallery.italy",
+    category: "community",
   },
-
-  // New portrait video
   {
     type: "video",
     src: "https://res.cloudinary.com/dgayidmn/video/upload/v1796050823/Bincy_Arrival.mp4",
-    alt: "A nurse sharing her journey",
-    location: "Italy",
-    category: "Our Nurses",
+    alt: "nursesGallery.gallery.nurseJourney",
+    location: "nursesGallery.gallery.italy",
+    category: "nurses",
   },
-
-  // New portrait image
   {
     type: "image",
     src: "/images/Bincy Image 2.png",
-    alt: "A special moment in Italy",
-    location: "Italy",
-    category: "Life in Italy",
+    alt: "nursesGallery.gallery.specialMoment",
+    location: "nursesGallery.gallery.italy",
+    category: "life",
   },
 ];
 
-const categories = [
+const categoryItems = [
+  { title: "arrivalStories", description: "arrivalDescription", icon: Plane },
   {
-    title: "Arrival Stories",
-    description: "First steps in a new country",
-    icon: Plane,
-  },
-  {
-    title: "Our Nursing Community",
-    description: "People, friendships and support",
+    title: "nursingCommunity",
+    description: "communityDescription",
     icon: Users,
   },
-  {
-    title: "Life in Italy",
-    description: "Work, culture and everyday life",
-    icon: Building2,
-  },
-  {
-    title: "In Their Own Words",
-    description: "Candid moments and experiences",
-    icon: Heart,
-  },
+  { title: "lifeInItaly", description: "lifeDescription", icon: Building2 },
+  { title: "ownWords", description: "ownWordsDescription", icon: Heart },
 ];
 
 export default function NursesGallery({
   ctaImage = "/images/italy-2.jpg",
   ctaHref = "/contact",
 }) {
+  const { t } = useTranslation();
+
   return (
     <section className="w-full bg-white px-4 py-12 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-7xl">
         {/* Heading */}
         <div className="mb-7">
           <p className="mb-2 text-sm font-semibold uppercase tracking-wide text-emerald-800">
-            Life in Italy with Maitri
+            {t("nursesGallery.eyebrow")}
           </p>
 
           <h2 className="max-w-4xl text-3xl font-bold leading-tight tracking-tight text-slate-950 sm:text-4xl lg:text-5xl">
-            Real People.{" "}
-            <span className="text-emerald-800">Real Journeys to Italy.</span>
+            {t("nursesGallery.title.before")}{" "}
+            <span className="text-emerald-800">
+              {t("nursesGallery.title.highlight")}
+            </span>
           </h2>
 
           <p className="mt-3 max-w-3xl text-base leading-7 text-slate-600">
-            From airport arrivals to new friends, workplaces and everyday
-            experiences — here are real moments from our nursing community as
-            they begin their journey in Italy.
+            {t("nursesGallery.description")}
           </p>
         </div>
 
         {/* Category cards */}
         <div className="mb-6 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
-          {categories.map(({ title, description, icon: Icon }) => (
+          {categoryItems.map(({ title, description, icon: Icon }) => (
             <div
               key={title}
               className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-4 transition-colors hover:border-emerald-200"
@@ -200,10 +184,10 @@ export default function NursesGallery({
 
               <div className="min-w-0">
                 <h3 className="text-sm font-semibold text-slate-900">
-                  {title}
+                  {t(`nursesGallery.categories.${title}`)}
                 </h3>
                 <p className="mt-1 text-xs leading-5 text-slate-500">
-                  {description}
+                  {t(`nursesGallery.categories.${description}`)}
                 </p>
               </div>
             </div>
@@ -214,7 +198,7 @@ export default function NursesGallery({
         <div className="mb-3 overflow-hidden rounded-2xl">
           <img
             src="/images/12.png"
-            alt="Nursing team in Italy"
+            alt={t("nursesGallery.featuredImageAlt")}
             fetchPriority="high"
             className="block h-auto max-h-[650px] w-full object-cover object-center"
           />
@@ -228,11 +212,11 @@ export default function NursesGallery({
               className="mb-2.5 break-inside-avoid overflow-hidden rounded-xl"
             >
               {item.type === "video" ? (
-                <VideoTitle src={item.src} alt={item.alt} />
+                <VideoTitle src={item.src} alt={t(item.alt)} />
               ) : (
                 <img
                   src={item.src}
-                  alt={item.alt}
+                  alt={t(item.alt)}
                   loading="lazy"
                   className="block h-auto w-full"
                 />
@@ -245,7 +229,7 @@ export default function NursesGallery({
         <div className="relative mt-6 min-h-64 overflow-hidden rounded-2xl bg-emerald-50 sm:min-h-56">
           <img
             src={ctaImage}
-            alt="Beautiful Italian city"
+            alt={t("nursesGallery.cta.imageAlt")}
             loading="lazy"
             className="absolute inset-0 h-full w-full object-cover"
           />
@@ -255,17 +239,15 @@ export default function NursesGallery({
           <div className="relative flex min-h-64 flex-col items-start justify-center gap-5 p-6 sm:min-h-56 sm:p-10 lg:max-w-2xl">
             <div>
               <p className="mb-2 text-sm font-semibold uppercase tracking-widest text-emerald-200">
-                Your journey starts here
+                {t("nursesGallery.cta.eyebrow")}
               </p>
 
               <h3 className="max-w-lg text-3xl font-bold leading-tight text-white sm:text-4xl">
-                Be Part of Our Growing Community
+                {t("nursesGallery.cta.title")}
               </h3>
 
               <p className="mt-3 max-w-lg text-sm leading-6 text-white/85 sm:text-base">
-                Join hundreds of nurses who are building successful careers and
-                fulfilling lives in Italy with the support of Maitri Global
-                Consultancy.
+                {t("nursesGallery.cta.description")}
               </p>
             </div>
           </div>
