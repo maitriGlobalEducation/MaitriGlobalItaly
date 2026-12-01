@@ -42,7 +42,7 @@ const Hero = () => {
       <a
         href="#"
         aria-label="Stella HR Home"
-        className="absolute top-15 sm:top-14 md:top-2 left-1/2 -translate-x-1/2 z-30 flex items-center justify-center h-27 w-36 sm:h-34 sm:w-44 md:h-34 md:w-48 lg:h-40 lg:w-56"
+        className="absolute top-18 sm:top-14 md:top-2 left-1/2 -translate-x-1/2 z-30 flex items-center justify-center h-27 w-36 sm:h-34 sm:w-44 md:h-34 md:w-48 lg:h-40 lg:w-56"
       >
         <img
           src="images/StallaHRLogo-noBG.png"
@@ -169,11 +169,12 @@ const Hero = () => {
       </div>
 
       {/* Hero Content */}
-      <div className="relative z-10 flex min-h-[100svh] w-full flex-col items-center justify-center px-5 sm:px-8 pt-32 pb-12 sm:pt-36 md:pt-28 md:pb-16 text-center">
+      <div className="relative z-10 flex min-h-[100svh] w-full flex-col items-center justify-center px-5 sm:px-8 pt-10 pb-12 sm:pt-36 md:pt-28 md:pb-16 text-center">
         {/* Heading */}
         <h1 className="max-w-5xl text-white text-[clamp(2.15rem,7vw,4.5rem)] leading-[1.12] font-bold tracking-tight mb-5 sm:mb-6 drop-shadow-2xl">
-          {t("hero.title")}
-          <br />
+          <span className="block sm:inline sm:whitespace-nowrap">
+            {t("hero.title")}
+          </span>{" "}
           <span>{t("hero.brand")}</span>
         </h1>
 
