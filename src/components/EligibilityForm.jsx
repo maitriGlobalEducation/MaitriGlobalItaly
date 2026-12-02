@@ -227,21 +227,9 @@ const EligibilityForm = () => {
       {/* Form Container */}
       <div className="relative z-20 flex min-h-screen items-center justify-center px-3 py-6 sm:px-6 sm:py-10">
         <div className="relative w-full max-w-4xl rounded-lg bg-white p-4 pt-24 text-gray-900 shadow-2xl sm:p-6 sm:pt-8 md:p-10">
-          {/* Logo */}
-          <a
-            href="#"
-            className="absolute left-2 top-2 z-10 flex h-20 w-20 items-center justify-center p-1 sm:left-3 sm:top-3 sm:h-28 sm:w-28 sm:p-2"
-          >
-            <img
-              src="/logomtg.png"
-              alt={t("eligibilityForm.logoAlt")}
-              className="h-full w-full object-contain"
-            />
-          </a>
-
           {/* Form Title */}
           {!submitted && (
-            <h2 className="mb-5 text-2xl font-bold leading-tight text-green-700 sm:mb-6 sm:pl-28 sm:text-3xl md:text-4xl">
+            <h2 className="mb-5 text-2xl font-bold leading-tight text-center text-green-700 sm:mb-6 sm:text-3xl md:text-4xl">
               {t("eligibilityForm.title")}
             </h2>
           )}

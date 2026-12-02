@@ -12,42 +12,44 @@ const Eligibility = () => {
   return (
     <section
       id="eligibility"
-      className="w-full flex justify-center px-4 sm:px-6 lg:px-8 py-10 sm:py-14 lg:py-16"
+      className="w-full bg-white px-4 py-10 sm:px-6 sm:py-14 lg:px-8 lg:py-16"
     >
-      <div className="relative w-full max-w-7xl mx-auto bg-white rounded-2xl sm:rounded-3xl shadow-xl border-t-6 sm:border-t-8 border-blue-500 px-5 sm:px-8 md:px-12 lg:px-16 pt-12 sm:pt-14 md:pt-16 pb-8 sm:pb-12 lg:pb-14 flex flex-col items-center mb-10 sm:mb-16 lg:mb-20">
-        {/* Floating Icon */}
-        <div className="absolute -top-7 sm:-top-8 left-1/2 -translate-x-1/2 bg-blue-500 rounded-full p-3 sm:p-3.5 shadow-lg">
-          <FaCheckCircle className="text-white text-3xl sm:text-4xl" />
+      <div className="mx-auto max-w-7xl">
+        {/* Heading */}
+        <div className="mb-8 text-center sm:mb-10">
+          <h2 className="text-2xl font-bold tracking-tight text-gray-900 sm:text-3xl">
+            {t("eligibility.title")}
+          </h2>
+
+          <div className="mx-auto my-3 h-1 w-12 rounded-full bg-blue-600" />
+
+          <p className="mx-auto max-w-3xl text-sm leading-7 text-gray-600 sm:text-base">
+            {t("eligibility.description")}
+          </p>
         </div>
 
-        {/* Heading */}
-        <h2 className="text-2xl sm:text-4xl md:text-5xl font-extrabold text-gray-900 leading-tight text-center mb-3">
-          {t("eligibility.title")}
-        </h2>
+        {/* Eligibility Box */}
+        <div className="rounded-2xl border border-gray-200 bg-white p-5 shadow-lg sm:p-8 lg:p-10">
+          <ul className="grid grid-cols-1 gap-x-10 gap-y-5 sm:grid-cols-2 lg:grid-cols-3">
+            {Array.isArray(eligibilityPoints) &&
+              eligibilityPoints.map((point, idx) => (
+                <li
+                  key={idx}
+                  data-aos="fade-up"
+                  data-aos-delay={idx * 100}
+                  className="flex items-start gap-3 border-b border-gray-100 pb-4 last:border-0 sm:last:border-b"
+                >
+                  <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-100 text-blue-600">
+                    <FaCheckCircle className="text-sm" />
+                  </span>
 
-        {/* Description */}
-        <p className="text-sm sm:text-base lg:text-lg text-gray-600 leading-relaxed text-center max-w-3xl mb-6 sm:mb-8">
-          {t("eligibility.description")}
-        </p>
-
-        {/* Eligibility Checklist */}
-        <ul className="w-full max-w-5xl space-y-4 sm:space-y-5 lg:space-y-6">
-          {Array.isArray(eligibilityPoints) &&
-            eligibilityPoints.map((point, idx) => (
-              <li
-                key={idx}
-                className="flex items-start gap-3 sm:gap-4 text-sm sm:text-base lg:text-xl text-gray-800 leading-relaxed"
-                data-aos="fade-up"
-                data-aos-delay={idx * 100}
-              >
-                <span className="shrink-0 mt-1 text-blue-500">
-                  <FaCheckCircle className="text-lg sm:text-2xl lg:text-3xl" />
-                </span>
-
-                <span>{point}</span>
-              </li>
-            ))}
-        </ul>
+                  <span className="text-sm leading-6 text-gray-700">
+                    {point}
+                  </span>
+                </li>
+              ))}
+          </ul>
+        </div>
       </div>
     </section>
   );

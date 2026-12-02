@@ -68,39 +68,51 @@ const WhyChooseUs = () => {
     <section
       id="why-choose-us"
       ref={ref}
-      className="w-full bg-white py-10 sm:py-16 lg:py-20"
+      className="w-full bg-white py-10 sm:py-14 lg:py-16"
     >
-      <div className="max-w-7xl w-full mx-auto px-5 sm:px-8 lg:px-10">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-12 lg:gap-16 items-center">
+      <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-10">
+        <div className="grid grid-cols-1 items-center gap-9 lg:grid-cols-2 lg:gap-14">
           {/* Left Side */}
           <div data-aos="fade-right" className="w-full">
-            <h2 className="text-3xl sm:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight tracking-tight mb-4 sm:mb-7">
-              {t("whyChooseUs.title")}
-            </h2>
+            {/* Heading */}
+            <div className="mb-5 sm:mb-7">
+              <h2 className="text-2xl font-bold leading-tight tracking-tight text-gray-900 sm:text-3xl lg:text-4xl">
+                {t("whyChooseUs.title")}
+              </h2>
 
-            <ul className="list-disc list-outside pl-5 sm:pl-6 space-y-2.5 sm:space-y-3 text-sm sm:text-lg text-gray-700 leading-relaxed mb-6 sm:mb-9">
+              <div className="mt-3 h-1 w-14 rounded-full bg-blue-500" />
+            </div>
+
+            {/* Benefits */}
+            <ul className="mb-7 space-y-3 sm:mb-8 sm:space-y-3.5">
               {Array.isArray(benefits) &&
                 benefits.map((benefit, index) => (
-                  <li key={index} className="pl-1">
-                    {benefit}
+                  <li
+                    key={index}
+                    className="flex items-start gap-3 rounded-xl border border-gray-100 bg-slate-50/80 px-3.5 py-3 text-sm leading-relaxed text-gray-700 transition-all duration-300 hover:border-blue-100 hover:bg-blue-50/50 sm:px-4 sm:py-3.5"
+                  >
+                    <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-blue-500 ring-4 ring-blue-100" />
+
+                    <span>{benefit}</span>
                   </li>
                 ))}
             </ul>
 
+            {/* CTA */}
             <a
               href="#eligibility-form"
-              className="group inline-flex items-center justify-center gap-3 w-full sm:w-auto min-h-11 sm:min-h-12 px-7 sm:px-9 py-3 bg-blue-500 hover:bg-blue-600 text-white font-semibold text-sm sm:text-base rounded-full shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300"
+              className="group inline-flex min-h-11 w-full items-center justify-center gap-3 rounded-full bg-blue-600 px-7 py-3 text-sm font-semibold text-white shadow-md shadow-blue-900/15 transition-all duration-300 hover:-translate-y-0.5 hover:bg-blue-700 hover:shadow-lg sm:min-h-12 sm:w-auto sm:px-9 sm:text-base"
             >
               {t("whyChooseUs.button")}
 
-              <span className="inline-block text-lg sm:text-xl leading-none transition-transform duration-300 rotate-[-45deg] group-hover:rotate-0">
+              <span className="inline-block rotate-[-45deg] text-lg leading-none transition-transform duration-300 group-hover:rotate-0 sm:text-xl">
                 →
               </span>
             </a>
           </div>
 
           {/* Right Side: Statistics */}
-          <div className="w-full grid grid-cols-2 gap-3 sm:gap-5 lg:gap-6">
+          <div className="grid w-full grid-cols-2 gap-3.5 sm:gap-5 lg:gap-6">
             {stats.map((stat, index) => {
               const Icon = stat.icon;
               const isLast = index === stats.length - 1;
@@ -111,29 +123,34 @@ const WhyChooseUs = () => {
                   data-aos="fade-up"
                   data-aos-delay={index * 100}
                   className={`
-                    ${isLast ? "col-span-2" : "col-span-1"}
-                    flex flex-col items-center justify-center
-                    min-h-32 sm:min-h-40 lg:min-h-44
-                    rounded-xl sm:rounded-3xl
-                    ${stat.bg}
-                    border border-gray-100
-                    p-3 sm:p-6
-                    shadow-sm
-                    hover:shadow-md hover:-translate-y-1
-                    transition-all duration-300
-                  `}
+                ${isLast ? "col-span-2" : "col-span-1"}
+                group relative flex min-h-32 flex-col items-center justify-center
+                overflow-hidden rounded-2xl border border-gray-200/80
+                ${stat.bg}
+                p-4 shadow-sm
+                transition-all duration-300
+                hover:-translate-y-1 hover:shadow-lg
+                sm:min-h-40 sm:rounded-3xl sm:p-6
+                lg:min-h-44
+              `}
                 >
-                  <div className="flex items-center justify-center w-9 h-9 sm:w-14 sm:h-14 rounded-full bg-white/80 mb-2 sm:mb-4">
-                    <Icon size={19} className={`${stat.color} sm:hidden`} />
+                  {/* Decorative Corner Accent */}
+                  <div className="absolute right-0 top-0 h-16 w-16 rounded-bl-full bg-white/30 transition-transform duration-500 group-hover:scale-125 sm:h-20 sm:w-20" />
+
+                  {/* Icon */}
+                  <div className="relative mb-2.5 flex h-10 w-10 items-center justify-center rounded-xl bg-white shadow-sm ring-1 ring-black/5 transition-transform duration-300 group-hover:scale-110 sm:mb-4 sm:h-14 sm:w-14 sm:rounded-2xl">
+                    <Icon size={20} className={`${stat.color} sm:hidden`} />
+
                     <Icon
                       size={28}
                       className={`${stat.color} hidden sm:block`}
                     />
                   </div>
 
+                  {/* Count */}
                   {stat.showCount && (
                     <div
-                      className={`text-2xl sm:text-4xl lg:text-5xl font-bold ${stat.color} leading-none mb-1.5 sm:mb-2`}
+                      className={`relative mb-1.5 text-2xl font-bold leading-none tracking-tight sm:mb-2 sm:text-4xl lg:text-5xl ${stat.color}`}
                     >
                       {inView && (
                         <CountUp
@@ -145,15 +162,16 @@ const WhyChooseUs = () => {
                     </div>
                   )}
 
+                  {/* Label */}
                   <div
                     className={`
-                      font-semibold text-gray-800 text-center leading-snug
-                      ${
-                        stat.showCount
-                          ? "text-xs sm:text-base"
-                          : "text-sm sm:text-lg"
-                      }
-                    `}
+                  relative max-w-full text-center font-semibold leading-snug text-gray-800
+                  ${
+                    stat.showCount
+                      ? "text-xs sm:text-base"
+                      : "text-sm sm:text-lg"
+                  }
+                `}
                   >
                     {stat.label}
                   </div>
